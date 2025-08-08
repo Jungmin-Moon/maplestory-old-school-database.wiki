@@ -1,4 +1,4 @@
-This is the page for Mobs and what information is available for mobs from the database. 
+This is the page for mobs and what information is available when searching for mobs from the database. 
 
 # Endpoints Mobs
 | URL | Return Type | Description |
