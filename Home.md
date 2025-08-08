@@ -4,7 +4,7 @@ The wiki will list the various endpoints exposed for use in tools that can consu
 
 Pages for Mobs, Equipment, Bosses and Drops will each have their own page to keep things neat.
 
-#Location Notes for Mobs and Bosses
+# Location Notes for Mobs and Bosses
 For the location value the ones accepted are the continents or a section in the continents themselves like Orbis and El Nath: 
 1. Victoria Island
 2. Orbis
